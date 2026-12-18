@@ -18,7 +18,7 @@
 
 ---
 
-*what i do*
+What i do
 
 robotics and autonomous systems. control loops, sensor fusion, embedded firmware, edge inference. the whole stack from motor driver to planner.
 
@@ -28,7 +28,7 @@ math. control theory, estimation, signal processing. i do a lot of it by hand be
 
 ---
 
-*now*
+Now
 
 - building autonomous systems that work offline
 - writing firmware for things that have to keep going when the wifi doesn't
@@ -39,7 +39,7 @@ math. control theory, estimation, signal processing. i do a lot of it by hand be
 
 ---
 
-*stack*
+Stack
 
 ```
 python · c · c++ · ros · opencv · pytorch
