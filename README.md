@@ -1,7 +1,7 @@
 ```markdown
 # robotics, drones, cs + math
 
-mostly the part where it has to run on a microcontroller.
+> the part where the math has to survive contact with hardware.
 
 ---
 
@@ -36,9 +36,8 @@ math. control theory, estimation, signal processing. i do a lot of it by hand be
 
 **before**
 
-- many prototypes. most did not survive.
-- some hardware, some C, some python
-- 3am debugging, regularly
+- prototypes. most did not survive.
+- embedded C, Python, and a bench full of dead boards
 
 ---
 
@@ -51,5 +50,5 @@ arduino · esp32 · stm32 · matlab · bash
 
 ---
 
-*the motor driver is always the problem.*
+> the motor driver is always the problem.
 ```
